@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <title>دار الهدى لتحفيظ القرآن الكريم — تحميل التطبيق الرسمي</title>
+  <meta name="description" content="التطبيق الرسمي لدار الهدى لتحفيظ القرآن الكريم — متابعة الحفظ والحضور والاختبارات والماليات لأولياء الأمور والمحفظين والإدارة." />
+  <link rel="icon" type="image/jpeg" href="logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary: #0B5E6F;
+      --primary-dark: #074451;
+      --primary-soft: #E7F2F4;
+      --secondary: #F28500;
+      --secondary-soft: #FEF3E6;
+      --burgundy: #7A1212;
+      --cream: #FAF6EE;
+      --bg: #F5F5F7;
+      --surface: #FFFFFF;
+      --ink: #111827;
+      --ink-secondary: #4B5563;
+      --ink-muted: #6B7280;
+      --border: #E5E7EB;
+      --success: #15803D;
+      --success-soft: #E8F7EE;
+      --radius-xl: 24px;
+      --radius-lg: 18px;
+      --radius-md: 14px;
+      --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04), 0 10px 30px rgba(11, 94, 111, 0.06);
+      --shadow-phone: 0 24px 60px rgba(7, 68, 81, 0.16), 0 4px 14px rgba(15, 23, 42, 0.08);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'IBM Plex Sans Arabic', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+    .navbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 12px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: inherit;
+    }
+    .brand img {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      object-fit: contain;
+      background: #fff;
+      border: 1px solid var(--border);
+      padding: 2px;
+    }
+    .brand-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--primary);
+      line-height: 1.2;
+    }
+    .brand-sub {
+      font-size: 11.5px;
+      color: var(--ink-muted);
+    }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .version-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--cream);
+      color: var(--primary);
+      border: 1px solid rgba(242, 133, 0, 0.28);
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .version-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--success);
+    }
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--primary);
+      color: #fff;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 9px 16px;
+      border-radius: 12px;
+      transition: background 0.2s ease, transform 0.15s ease;
+    }
+    .nav-cta:hover { background: var(--primary-dark); transform: translateY(-1px); }
+
+    /* Hero */
+    .hero {
+      padding: 52px 0 44px;
+      background:
+        radial-gradient(60% 55% at 18% 12%, rgba(242, 133, 0, 0.08), transparent 65%),
+        radial-gradient(55% 60% at 85% 20%, rgba(11, 94, 111, 0.08), transparent 65%),
+        linear-gradient(180deg, #FFFFFF 0%, var(--bg) 100%);
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 44px;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-size: clamp(28px, 4.2vw, 42px);
+      font-weight: 700;
+      line-height: 1.25;
+      color: var(--ink);
+      margin-bottom: 16px;
+      letter-spacing: -0.01em;
+    }
+    .hero h1 span {
+      color: var(--primary);
+    }
+    .hero-desc {
+      font-size: 16px;
+      color: var(--ink-secondary);
+      margin-bottom: 28px;
+      max-width: 540px;
+    }
+
+    /* Download Box */
+    .download-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      padding: 20px;
+      box-shadow: var(--shadow-card);
+      max-width: 520px;
+    }
+    .btn-primary-download {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      width: 100%;
+      background: var(--primary);
+      color: #fff;
+      text-decoration: none;
+      padding: 16px 22px;
+      border-radius: var(--radius-md);
+      font-size: 16.5px;
+      font-weight: 700;
+      transition: background 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+      box-shadow: 0 8px 20px rgba(11, 94, 111, 0.22);
+    }
+    .btn-primary-download:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 26px rgba(11, 94, 111, 0.28);
+    }
+    .btn-primary-download svg { flex-shrink: 0; }
+    .download-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+    .alt-link {
+      color: var(--primary);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .alt-link:hover { text-decoration: underline; }
+
+    .trust-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-top: 20px;
+      font-size: 13px;
+      color: var(--ink-secondary);
+    }
+    .trust-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 500;
+    }
+    .trust-item svg { color: var(--secondary); }
+
+    /* Phone Showcase Mockup */
+    .phone-wrap {
+      display: flex;
+      justify-content: center;
+    }
+    .phone {
+      width: 300px;
+      background: #0F172A;
+      border-radius: 40px;
+      padding: 11px;
+      box-shadow: var(--shadow-phone);
+      border: 2px solid #1E293B;
+    }
+    .phone-screen {
+      background: var(--bg);
+      border-radius: 30px;
+      overflow: hidden;
+    }
+    .phone-notch {
+      height: 24px;
+      background: var(--surface);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .phone-notch span {
+      width: 74px;
+      height: 12px;
+      border-radius: 999px;
+      background: #111827;
+    }
+    .phone-appbar {
+      background: var(--surface);
+      padding: 8px 14px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--border);
+    }
+    .phone-appbar-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+    .phone-cloud {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--success-soft);
+      color: var(--success);
+      display: grid;
+      place-items: center;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .phone-body {
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .mock-cream {
+      background: var(--cream);
+      border: 1px solid rgba(242, 133, 0, 0.3);
+      border-radius: 14px;
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .mock-cream img {
+      width: 36px;
+      height: 36px;
+      border-radius: 9px;
+      object-fit: contain;
+      background: #fff;
+    }
+    .mock-hijri { font-size: 12px; font-weight: 700; color: var(--primary); }
+    .mock-greg { font-size: 10px; color: var(--ink-muted); }
+    .mock-student {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 10px;
+    }
+    .mock-student-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 7px;
+    }
+    .mock-name { font-size: 12.5px; font-weight: 700; }
+    .mock-badge {
+      font-size: 10px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 8px;
+      background: var(--secondary-soft);
+      color: var(--secondary);
+    }
+    .mock-chips {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 5px;
+      margin-bottom: 7px;
+    }
+    .mock-chip {
+      text-align: center;
+      font-size: 10.5px;
+      font-weight: 600;
+      padding: 4px 0;
+      border-radius: 8px;
+      background: var(--bg);
+      color: var(--ink-muted);
+    }
+    .mock-chip.active { background: var(--success); color: #fff; }
+    .mock-slots {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 5px;
+    }
+    .mock-slot {
+      background: var(--cream);
+      border: 1px solid rgba(11, 94, 111, 0.2);
+      border-radius: 8px;
+      padding: 5px 6px;
+    }
+    .mock-slot-lbl { font-size: 9.5px; font-weight: 700; color: var(--primary); }
+    .mock-slot-val { font-size: 9.5px; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .mock-notif {
+      background: var(--primary);
+      color: #fff;
+      border-radius: 12px;
+      padding: 9px 11px;
+      font-size: 11px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .mock-notif-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--secondary);
+      flex-shrink: 0;
+    }
+
+    /* Sections */
+    section.block { padding: 52px 0; }
+    .section-head {
+      text-align: center;
+      max-width: 600px;
+      margin: 0 auto 32px;
+    }
+    .section-head h2 {
+      font-size: clamp(22px, 3vw, 28px);
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 8px;
+    }
+    .section-head p {
+      font-size: 14.5px;
+      color: var(--ink-secondary);
+    }
+
+    /* Features Grid */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+    .feature-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.03);
+    }
+    .feature-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 13px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 14px;
+    }
+    .icon-teal { background: var(--primary-soft); color: var(--primary); }
+    .icon-amber { background: var(--secondary-soft); color: var(--secondary); }
+    .icon-green { background: var(--success-soft); color: var(--success); }
+    .icon-cream { background: var(--cream); color: var(--burgundy); }
+    .feature-card h3 {
+      font-size: 16.5px;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: var(--ink);
+    }
+    .feature-card p {
+      font-size: 13.8px;
+      color: var(--ink-secondary);
+    }
+
+    /* Steps + QR Split */
+    .install-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 20px;
+      align-items: stretch;
+    }
+    .steps-card, .qr-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      padding: 26px;
+      box-shadow: var(--shadow-card);
+    }
+    .steps-card h3, .qr-card h3 {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 18px;
+    }
+    .step-item {
+      display: flex;
+      gap: 14px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .step-item:last-child { border-bottom: none; padding-bottom: 0; }
+    .step-num {
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 14px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .step-title { font-size: 14.5px; font-weight: 700; margin-bottom: 2px; }
+    .step-text { font-size: 13.2px; color: var(--ink-secondary); }
+
+    .qr-card {
+      background: var(--cream);
+      border-color: rgba(242, 133, 0, 0.35);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .qr-box {
+      background: #fff;
+      padding: 14px;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      margin: 8px 0 14px;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+    }
+    .qr-box img {
+      display: block;
+      width: 176px;
+      height: 176px;
+    }
+    .qr-hint {
+      font-size: 13px;
+      color: var(--ink-secondary);
+      margin-bottom: 14px;
+      max-width: 240px;
+    }
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: #fff;
+      color: var(--primary);
+      border: 1.5px solid var(--primary);
+      border-radius: 12px;
+      padding: 9px 16px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .btn-outline:hover { background: var(--primary); color: #fff; }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      padding: 24px 0;
+      text-align: center;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+    footer strong { color: var(--primary); }
+
+    /* Responsive */
+    @media (max-width: 860px) {
+      .hero-grid, .install-grid, .features-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero { padding: 34px 0 36px; }
+      .phone-wrap { order: -1; }
+      .phone { width: 274px; }
+      .version-pill { display: none; }
+    }
+
+    /* Clean Print Poster for QR Card */
+    @media print {
+      .navbar, .hero, #features, .steps-card, footer, .btn-outline { display: none !important; }
+      body { background: #fff; }
+      .qr-card {
+        box-shadow: none;
+        border: 2px solid var(--primary);
+        max-width: 420px;
+        margin: 40px auto;
+        padding: 36px;
+      }
+      .qr-box img { width: 240px; height: 240px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a class="brand" href="#">
+        <img src="logo.jpg" alt="شعار دار الهدى" />
+        <div>
+          <div class="brand-title">دار الهدى</div>
+          <div class="brand-sub">لتحفيظ القرآن الكريم</div>
+        </div>
+      </a>
+      <div class="nav-actions">
+        <span class="version-pill"><span class="version-dot"></span> الإصدار 1.0.0</span>
+        <a class="nav-cta" href="#download-box">تحميل التطبيق</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">التطبيق الرسمي لدار الهدى لتحفيظ القرآن الكريم</div>
+          <h1>متابعة الحفظ والحضور <span>بضغطة واحدة</span> وفي ثوانٍ</h1>
+          <p class="hero-desc">
+            بديل عصري وسريع للكراسة الورقية والكشوفات المالية — يجمع ولي الأمر والمحفظ وإدارة الدار في مكان واحد، ويعمل بسلاسة حتى بدون إنترنت.
+          </p>
+
+          <div id="download-box" class="download-card">
+            <a id="primary-download-btn" class="btn-primary-download" href="https://github.com/mohamed-emara12/dar-alhuda-app/releases/latest/download/dar-alhuda-arm64.apk">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span>تحميل تطبيق دار الهدى للأندرويد</span>
+            </a>
+
+            <div class="download-meta">
+              <span>الإصدار 1.0.0 • حجم خفيف (23.8 ميجا)</span>
+              <a id="legacy-download-btn" class="alt-link" href="https://github.com/mohamed-emara12/dar-alhuda-app/releases/latest/download/dar-alhuda-legacy.apk">
+                نسخة الأجهزة القديمة
+              </a>
+            </div>
+          </div>
+
+          <div class="trust-row">
+            <span class="trust-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              تحميل مباشر بدون بريد إلكتروني
+            </span>
+            <span class="trust-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              تحديثات تلقائية مباشرة
+            </span>
+            <span class="trust-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              آمن ومخصّص لدار الهدى
+            </span>
+          </div>
+        </div>
+
+        <div class="phone-wrap" aria-hidden="true">
+          <div class="phone">
+            <div class="phone-screen">
+              <div class="phone-notch"><span></span></div>
+              <div class="phone-appbar">
+                <div class="phone-appbar-title">الحلقة اليومية</div>
+                <div class="phone-cloud">✓</div>
+              </div>
+              <div class="phone-body">
+                <div class="mock-cream">
+                  <img src="logo.jpg" alt="" />
+                  <div>
+                    <div class="mock-hijri">دار الهدى • التقويم الهجري</div>
+                    <div class="mock-greg">مزامنة فورية وعمل كامل بدون إنترنت</div>
+                  </div>
+                </div>
+                <div class="mock-student">
+                  <div class="mock-student-top">
+                    <span class="mock-name">يوسف أحمد محمود</span>
+                    <span class="mock-badge">ممتاز • ١ جزء</span>
+                  </div>
+                  <div class="mock-chips">
+                    <div class="mock-chip active">حاضر</div>
+                    <div class="mock-chip">متأخر</div>
+                    <div class="mock-chip">غائب</div>
+                  </div>
+                  <div class="mock-slots">
+                    <div class="mock-slot">
+                      <div class="mock-slot-lbl">اللوح</div>
+                      <div class="mock-slot-val">الملك 1-15</div>
+                    </div>
+                    <div class="mock-slot">
+                      <div class="mock-slot-lbl">الماضي</div>
+                      <div class="mock-slot-val">القلم 1-30</div>
+                    </div>
+                    <div class="mock-slot">
+                      <div class="mock-slot-lbl">التحضير</div>
+                      <div class="mock-slot-val">الملك 16-30</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="mock-notif">
+                  <span class="mock-notif-dot"></span>
+                  <span>إشعار لولي الأمر: تم تسجيل حفظ اليوم بنجاح</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="block">
+      <div class="container">
+        <div class="section-head">
+          <h2>كل ما تحتاجه دار الهدى في تطبيق واحد</h2>
+          <p>تجربة مصممة خصيصاً لسرعة الاستخدام وخفة الأداء على جميع الهواتف</p>
+        </div>
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon icon-teal">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>متابعة شاملة لولي الأمر</h3>
+            <p>دخول مباشر برقم الهاتف والرقم القومي للابن، مع تبديل سريع بين جميع أبنائك، والاستماع لتسجيلات التلاوة، وتنبيه يومي تلقائي.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon icon-amber">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </div>
+            <h3>شاشة محفظ فائقة السرعة</h3>
+            <p>تسجيل الحضور واللوح والماضي والتحضير والتجويد في صف واحد لكل طالب، مع حاسبة الأجزاء والعمل الكامل بدون إنترنت.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon icon-green">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="m9 15 2 2 4-4"/></svg>
+            </div>
+            <h3>الاختبارات الشفوية والإلكترونية</h3>
+            <p>رصد فوري للاختبارات الحضورية أو إنشاء اختبارات إلكترونية داخل التطبيق مع تصحيح تلقائي وإشعار فوري بالنتيجة.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon icon-cream">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+            </div>
+            <h3>الماليات وتقارير Excel</h3>
+            <p>إدارة الاشتراكات الشهرية والتسعير المرن والمصروفات، مع تصدير كشوفات Excel عربية منظمة بضغطة زر.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" style="padding-top: 8px;">
+      <div class="container install-grid">
+        <div class="steps-card">
+          <h3>خطوات التثبيت في أقل من دقيقة</h3>
+          <div class="step-item">
+            <div class="step-num">1</div>
+            <div>
+              <div class="step-title">حمّل التطبيق</div>
+              <div class="step-text">اضغط على زر «تحميل تطبيق دار الهدى للأندرويد» في الأعلى وانتظر ثوانٍ حتى يكتمل الملف.</div>
+            </div>
+          </div>
+          <div class="step-item">
+            <div class="step-num">2</div>
+            <div>
+              <div class="step-title">افتح الملف واضغط تثبيت</div>
+              <div class="step-text">عند التثبيت لأول مرة فقط، سيطلب الهاتف السماح بتثبيت التطبيقات من المتصفح — اضغط «سماح» ثم «تثبيت».</div>
+            </div>
+          </div>
+          <div class="step-item">
+            <div class="step-num">3</div>
+            <div>
+              <div class="step-title">سجّل الدخول مباشرة</div>
+              <div class="step-text">سجّل كولي أمر برقم الهاتف والرقم القومي للابن، أو كمحفظ/إدارة — وبمجرد صدور أي تحديث مستقبلاً سيصلك تنبيه داخل التطبيق للتحديث فوق النسخة الحالية مباشرة.</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="qr-card">
+          <h3>امسح الكود من كاميرا الهاتف</h3>
+          <div class="qr-box">
+            <img id="qr-image" alt="رمز QR لتحميل تطبيق دار الهدى" />
+          </div>
+          <p class="qr-hint">يمكنك طباعة هذه البطاقة وتعليقها في مقر دار الهدى لتحميل التطبيق فوراً.</p>
+          <button type="button" class="btn-outline" onclick="window.print()">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+            طباعة بطاقة QR للدار
+          </button>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <strong>دار الهدى لتحفيظ القرآن الكريم</strong> • صفحة تحميل رسمية مخصّصة لأعضاء وأولياء أمور الدار • الإصدار 1.0.0
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var pageUrl = window.location.href.split('#')[0];
+      var qrImg = document.getElementById('qr-image');
+      if (qrImg) {
+        qrImg.src = 'https://api.qrserver.com/v1/create-qr-code/?size=280x280&margin=6&color=0B5E6F&data=' + encodeURIComponent(pageUrl);
+      }
+    })();
+  </script>
+</body>
+</html>
